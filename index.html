@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10141c">
+  <meta name="description" content="Raylemm — Roblox scripting portfolio. Gameplay systems, mechanics, and Luau development.">
+  <title>Raylemm | Roblox Scripting Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Raylemm home">
+      <span class="brand-mark">R<span>.</span></span>
+      <span>RAYLEMM</span>
+    </a>
+    <nav><a class="active" href="#work">My Work</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="status-dot"></span> ROBLOX LUAU DEVELOPER</div>
+      <h1>Building systems.<br><span>Creating gameplay.</span></h1>
+      <p class="hero-copy">A showcase of Roblox scripting projects, gameplay systems, and mechanics.</p>
+      <a class="hero-link" href="#work">Explore my work <span>↓</span></a>
+      <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">SELECTED PROJECTS</div>
+          <h2>My Work<span class="blue-period">.</span></h2>
+        </div>
+        <p>Project demonstrations will be added here.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" tabindex="0" role="button" aria-label="Combat System, demo coming soon" data-title="Combat System" data-description="Combos, hit detection, and ability mechanics. A video demonstration will be added here.">
+          <div class="thumbnail combat">
+            <div class="thumb-grid"></div><span class="thumb-index">01 / SYSTEM</span>
+            <div class="abstract-shape slash"></div><div class="play-button">▶</div>
+            <span class="thumb-label">COMBAT</span>
+          </div>
+          <div class="project-info"><div><h3>Combat System</h3><p>Combos, hit detection, and abilities</p></div><span class="arrow">↗</span></div>
+          <div class="card-status">DEMO COMING SOON</div>
+        </article>
+
+        <article class="project-card" tabindex="0" role="button" aria-label="Movement System, demo coming soon" data-title="Movement System" data-description="Dashing, sliding, and advanced movement mechanics. A video demonstration will be added here.">
+          <div class="thumbnail movement">
+            <div class="thumb-grid"></div><span class="thumb-index">02 / SYSTEM</span>
+            <div class="motion-lines"></div><div class="play-button">▶</div>
+            <span class="thumb-label">MOVEMENT</span>
+          </div>
+          <div class="project-info"><div><h3>Movement System</h3><p>Dashing, sliding, and advanced movement</p></div><span class="arrow">↗</span></div>
+          <div class="card-status">DEMO COMING SOON</div>
+        </article>
+
+        <article class="project-card" tabindex="0" role="button" aria-label="NPC AI, demo coming soon" data-title="NPC AI" data-description="NPC pathfinding, enemy behavior, and decision-making. A video demonstration will be added here.">
+          <div class="thumbnail ai">
+            <div class="thumb-grid"></div><span class="thumb-index">03 / SYSTEM</span>
+            <div class="node-map"><i></i><i></i><i></i><i></i><b></b></div><div class="play-button">▶</div>
+            <span class="thumb-label">ARTIFICIAL INTELLIGENCE</span>
+          </div>
+          <div class="project-info"><div><h3>NPC AI</h3><p>Pathfinding and enemy behavior</p></div><span class="arrow">↗</span></div>
+          <div class="card-status">DEMO COMING SOON</div>
+        </article>
+
+        <article class="project-card" tabindex="0" role="button" aria-label="Vehicle Physics, demo coming soon" data-title="Vehicle Physics" data-description="Vehicle handling, suspension, and physics behavior. A video demonstration will be added here.">
+          <div class="thumbnail vehicle">
+            <div class="thumb-grid"></div><span class="thumb-index">04 / SYSTEM</span>
+            <div class="vehicle-ring"></div><div class="play-button">▶</div>
+            <span class="thumb-label">PHYSICS</span>
+          </div>
+          <div class="project-info"><div><h3>Vehicle Physics</h3><p>Handling, suspension, and physics</p></div><span class="arrow">↗</span></div>
+          <div class="card-status">DEMO COMING SOON</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><div class="eyebrow">HAVE A PROJECT IN MIND?</div><h2>Let's build something.</h2><p>Reach out to discuss a Roblox scripting project or collaboration.</p></div>
+      <a class="contact-button" href="https://www.roblox.com/" target="_blank" rel="noreferrer">Contact Raylemm <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#">RAYLEMM<span>.</span></a><span>ROBLOX SCRIPTING PORTFOLIO</span><span>© <span id="year"></span> RAYLEMM</span></footer>
+
+  <div class="modal" id="project-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" aria-label="Close" data-close>×</button>
+      <div class="modal-icon">▶</div>
+      <div class="eyebrow">PROJECT PREVIEW</div>
+      <h2 id="modal-title">Project title</h2>
+      <p id="modal-description"></p>
+      <div class="coming-soon">VIDEO DEMONSTRATION COMING SOON</div>
+      <p class="modal-hint">When your demo is ready, replace this preview with your video.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
